@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://cd199307.github.io/sitemap.xml
